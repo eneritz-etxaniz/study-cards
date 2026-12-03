@@ -68,6 +68,8 @@ A flashcard app to study Asian languages with your own notes, including practisi
   - `apps/mobile`: later, with Expo.
 - Tests: Vitest on the web, Jest on the API (the NestJS default), Playwright for E2E.
 - Local database with Docker Compose.
+- It starts as a React rebuild of the Hanzi notebook prototype. Read `docs/PROTOTYPE.md` before working on any feature.
+- Never commit study content from the prototype, from textbooks or from Eneritz's notes. Only made-up examples.
 - Each user owns their decks. Never show one user's data to another.
 - The UI is translated. Spanish and English first.
 - Keep the UI calm and easy to read: short text, clear buttons, no clutter.
