@@ -60,7 +60,7 @@ These rules apply to every change in this repository. Read them before starting 
 
 ## This project
 
-A flashcard app to study languages with your own notes. It started with Chinese, so it lets you practise characters by drawing them.
+A flashcard app to study Asian languages with your own notes, including practising characters by drawing them.
 
 - Monorepo with pnpm workspaces:
   - `apps/web`: Vite, React, TypeScript.
