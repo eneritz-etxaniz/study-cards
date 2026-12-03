@@ -60,7 +60,10 @@ These rules apply to every change in this repository. Read them before starting 
 
 ## This project
 
-A flashcard app to study Asian languages with your own notes, including practising characters by drawing them.
+A study app for any language with your own notes: flashcards, games and handwriting practice for Asian characters.
+
+- The user picks a language, and inside each language there are lessons. Chinese and French come first.
+- Features depend on the language: pinyin only for Chinese, drawing games only for languages with characters, and the speech voice of each language.
 
 - Monorepo with pnpm workspaces:
   - `apps/web`: Vite, React, TypeScript.

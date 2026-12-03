@@ -46,6 +46,7 @@ Eneritz built a first version of this app as a single page: the Hanzi notebook. 
 
 ## Rules for the new app
 
+- The prototype is only for Chinese. The new app works for any language: the user picks a language and then sees its lessons. What the prototype calls topics are lessons in the new app.
 - Do not copy text, word lists or sentences from the prototype or from textbooks.
 - The app ships with a short example topic made up for this project, so a new user can try it.
 - Each user adds their own notes by pasting them, like in the prototype.
