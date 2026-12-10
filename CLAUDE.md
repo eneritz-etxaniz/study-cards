@@ -66,11 +66,13 @@ A study app for any language with your own notes: flashcards, games and handwrit
 - Features depend on the language: pinyin only for Chinese, drawing games only for languages with characters, and the speech voice of each language.
 
 - Monorepo with pnpm workspaces:
-  - `apps/web`: Vite, React, TypeScript.
-  - `apps/api`: NestJS, TypeScript, PostgreSQL with Prisma.
+  - `apps/web`: Vite, React, TypeScript, TanStack Query for data from the API, Storybook for the shared UI components.
+  - `apps/api`: NestJS, TypeScript, PostgreSQL with Prisma, Redis with BullMQ for background jobs.
   - `apps/mobile`: later, with Expo.
 - Tests: Vitest on the web, Jest on the API (the NestJS default), Playwright for E2E.
-- Local database with Docker Compose.
+- Local database and Redis with Docker Compose.
+- Deploy: AWS.
+- Only add a tool when a task needs it. No Kafka, Kubernetes or microservices.
 - It starts as a React rebuild of the Hanzi notebook prototype. Read `docs/PROTOTYPE.md` before working on any feature.
 - Never commit study content from the prototype, from textbooks or from Eneritz's notes. Only made-up examples.
 - Each user owns their decks. Never show one user's data to another.

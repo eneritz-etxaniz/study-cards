@@ -9,11 +9,13 @@ How the app is organised: the user picks a language, and inside each language th
 
 - [ ] Set up the monorepo with pnpm workspaces, ESLint and Prettier
 - [ ] Create the web app in `apps/web` with Vite, React, TypeScript and Vitest
+- [ ] Set up Storybook in the web app
 - [ ] Run lint and tests on every pull request with GitHub Actions
 - [ ] Write the README: what it is and how to run it
 
 ## Phase 2: the notebook in React for any language (saved on the device for now)
 
+- [ ] Shared UI components (button, card, text field) with their Storybook stories
 - [ ] Data model for languages, lessons, words, examples and progress, saved in local storage
 - [ ] Language settings: which features each language has (pinyin, drawing characters, speech voice)
 - [ ] Language picker page: choose the language to study and add a new one
@@ -43,6 +45,16 @@ How the app is organised: the user picks a language, and inside each language th
 - [ ] Sign up and log in, then go to the language picker
 - [ ] Save languages, lessons and progress in the account, the newest copy wins
 - [ ] Each user only sees their own data
+- [ ] Load and save data in the web app with TanStack Query
+- [ ] Add Redis and BullMQ to the API, with Redis in Docker Compose
+- [ ] Choose how reminders are sent, for example by email (needs Eneritz)
+- [ ] Daily study reminder as a background job: find users with words due and send them a reminder
+- [ ] Suggest example sentences for a word with an LLM, which the user can accept or edit (needs Eneritz: API key)
+
+## Phase 3b: deploy
+
+- [ ] Dockerfile for the API
+- [ ] Deploy the web app, the API, PostgreSQL and Redis to AWS (needs Eneritz: AWS account)
 
 ## Phase 4: mobile app
 
