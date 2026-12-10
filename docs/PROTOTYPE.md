@@ -1,6 +1,6 @@
 # What the first prototype does
 
-Eneritz built a first version of this app as a single page: the Hanzi notebook. The new app starts from it and rebuilds it in React, step by step. The prototype itself is not in this repository, and neither is its study content. This file only describes what it does.
+The first version of this app was a single page: the Hanzi notebook. The new app starts from it and rebuilds it in React, step by step. The prototype itself is not in this repository, and neither is its study content. This file only describes what it does.
 
 ## Topics
 

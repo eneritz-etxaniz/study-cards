@@ -7,13 +7,13 @@ These rules apply to every change in this repository. Read them before starting 
 - Never commit or push to `main` or `pre`.
 - Always start from the latest `pre`.
 - Branch names: `feature/short-name` or `fix/short-name`, in English and kebab-case.
-- Open every pull request into `pre`. Never merge it: Eneritz reviews and merges.
+- Open every pull request into `pre`. Never merge it: the repository owner reviews and merges.
 - `pre` goes to `main` only after the E2E tests pass.
 
 ## Picking work
 
 - Tasks live in `docs/ROADMAP.md`. Take the first unchecked task that is not already in an open pull request.
-- Skip tasks marked `(needs Eneritz)`.
+- Skip a task that needs a decision, an account or a key the repository does not have yet.
 - Mark the task as done in `docs/ROADMAP.md` in the same pull request.
 - If there are 3 or more open pull requests waiting for review, do not open a new one.
 - One task per session. Keep it small enough to review in a few minutes.
@@ -74,7 +74,7 @@ A study app for any language with your own notes: flashcards, games and handwrit
 - Deploy: AWS.
 - Only add a tool when a task needs it. No Kafka, Kubernetes or microservices.
 - It starts as a React rebuild of the Hanzi notebook prototype. Read `docs/PROTOTYPE.md` before working on any feature.
-- Never commit study content from the prototype, from textbooks or from Eneritz's notes. Only made-up examples.
+- Never commit study content from the prototype, from textbooks or from personal notes. Only made-up examples.
 - Each user owns their decks. Never show one user's data to another.
 - The UI is translated. Spanish and English first.
 - Keep the UI calm and easy to read: short text, clear buttons, no clutter.

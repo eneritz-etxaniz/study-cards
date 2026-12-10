@@ -47,14 +47,13 @@ How the app is organised: the user picks a language, and inside each language th
 - [ ] Each user only sees their own data
 - [ ] Load and save data in the web app with TanStack Query
 - [ ] Add Redis and BullMQ to the API, with Redis in Docker Compose
-- [ ] Choose how reminders are sent, for example by email (needs Eneritz)
-- [ ] Daily study reminder as a background job: find users with words due and send them a reminder
-- [ ] Suggest example sentences for a word with an LLM, which the user can accept or edit (needs Eneritz: API key)
+- [ ] Daily study reminder as a background job: find users with words due and send them a reminder by email
+- [ ] Suggest example sentences for a word with an LLM, which the user can accept or edit
 
 ## Phase 3b: deploy
 
 - [ ] Dockerfile for the API
-- [ ] Deploy the web app, the API, PostgreSQL and Redis to AWS (needs Eneritz: AWS account)
+- [ ] Deploy the web app, the API, PostgreSQL and Redis to AWS
 
 ## Phase 4: mobile app
 
