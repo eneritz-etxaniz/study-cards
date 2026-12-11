@@ -22,7 +22,6 @@ How the app is organised: the user picks a language, and inside each language th
 - [ ] Language picker page: choose the language to study and add a new one
 - [ ] Lessons page for the chosen language
 - [ ] Read a pasted lesson text into words and examples, with unit tests
-- [ ] Turn Chinese pinyin with tone numbers into tone marks, with unit tests
 - [ ] Create and edit a lesson by pasting text
 - [ ] Lesson page with its words and their status
 - [ ] Word levels and picking the words for a round, with unit tests

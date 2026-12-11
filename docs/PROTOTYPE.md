@@ -7,7 +7,6 @@ The first version of this app was a single page: the Hanzi notebook. The new app
 - The home page lists vocabulary topics, for example one per lesson.
 - A topic is created by pasting text. One word per line: characters, pinyin and meaning, separated by `|`, a tab or ` - `.
 - Lines that start with `>` add an example sentence to the word above: characters, pinyin and meaning.
-- Pinyin can be written with tone numbers (`ni3 hao3`) and is turned into tone marks (`nǐ hǎo`).
 - Repeated words in a topic are ignored.
 
 ## Progress
@@ -47,6 +46,5 @@ The first version of this app was a single page: the Hanzi notebook. The new app
 ## Rules for the new app
 
 - The prototype is only for Chinese. The new app works for any language: the user picks a language and then sees its lessons. What the prototype calls topics are lessons in the new app.
-- Do not copy text, word lists or sentences from the prototype or from textbooks.
 - The app ships with a short example topic made up for this project, so a new user can try it.
 - Each user adds their own notes by pasting them, like in the prototype.

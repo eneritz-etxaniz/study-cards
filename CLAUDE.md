@@ -76,7 +76,6 @@ A study app for any language with your own notes: flashcards, games and handwrit
 - LLM features call the API from the backend only. The key never reaches the browser.
 - Only add a tool when a task needs it. No Kafka, Kubernetes or microservices.
 - It starts as a React rebuild of the Hanzi notebook prototype. Read `docs/PROTOTYPE.md` before working on any feature.
-- Never commit study content from the prototype, from textbooks or from personal notes. Only made-up examples.
 - Each user owns their decks. Never show one user's data to another.
 - The UI is translated. Spanish and English first.
 - Keep the UI calm and easy to read: short text, clear buttons, no clutter.
