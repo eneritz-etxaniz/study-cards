@@ -8,14 +8,15 @@ How the app is organised: the user picks a language, and inside each language th
 ## Phase 1: setup
 
 - [ ] Set up the monorepo with pnpm workspaces, ESLint and Prettier
-- [ ] Create the web app in `apps/web` with Vite, React, TypeScript and Vitest
+- [ ] Create the web app in `apps/web` with Next.js, TypeScript, Tailwind and Vitest
 - [ ] Set up Storybook in the web app
+- [ ] Set up Redux Toolkit in the web app
 - [ ] Run lint and tests on every pull request with GitHub Actions
 - [ ] Write the README: what it is and how to run it
 
 ## Phase 2: the notebook in React for any language (saved on the device for now)
 
-- [ ] Shared UI components (button, card, text field) with their Storybook stories
+- [ ] Shared UI components (button, card, text field) with Tailwind and their Storybook stories
 - [ ] Data model for languages, lessons, words, examples and progress, saved in local storage
 - [ ] Language settings: which features each language has (pinyin, drawing characters, speech voice)
 - [ ] Language picker page: choose the language to study and add a new one
@@ -25,6 +26,7 @@ How the app is organised: the user picks a language, and inside each language th
 - [ ] Create and edit a lesson by pasting text
 - [ ] Lesson page with its words and their status
 - [ ] Word levels and picking the words for a round, with unit tests
+- [ ] Study session state with Redux Toolkit: current round, answers and score
 - [ ] Game: Cards
 - [ ] Game: Test
 - [ ] Game: Listen, with the browser speech voice of the lesson's language
@@ -48,12 +50,15 @@ How the app is organised: the user picks a language, and inside each language th
 - [ ] Load and save data in the web app with TanStack Query
 - [ ] Add Redis and BullMQ to the API, with Redis in Docker Compose
 - [ ] Daily study reminder as a background job: find users with words due and send them a reminder by email
-- [ ] Suggest example sentences for a word with an LLM, which the user can accept or edit
+- [ ] Explain a word with an LLM: meaning, use and a simple example, in the user's language
+- [ ] Generate practice questions for a lesson with an LLM, which the user can accept or edit
+- [ ] Cache LLM answers in Redis so the same request is not paid twice
 
 ## Phase 3b: deploy
 
 - [ ] Dockerfile for the API
-- [ ] Deploy the web app, the API, PostgreSQL and Redis to AWS
+- [ ] Write the AWS infrastructure in Terraform: API, PostgreSQL, Redis and the web app
+- [ ] Deploy with GitHub Actions and Terraform
 
 ## Phase 4: mobile app
 
