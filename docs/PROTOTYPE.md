@@ -5,7 +5,7 @@ The first version of this app was a single page: the Hanzi notebook. The new app
 ## Topics
 
 - The home page lists vocabulary topics, for example one per lesson.
-- A topic is created by pasting text. One word per line: characters, pinyin and meaning, separated by `|`, a tab or ` - `.
+- A topic is created by pasting text. One word per line: characters, pinyin and meaning, separated by `|`, a tab or a hyphen with a space on each side.
 - Lines that start with `>` add an example sentence to the word above: characters, pinyin and meaning.
 - Repeated words in a topic are ignored.
 
@@ -19,15 +19,15 @@ The first version of this app was a single page: the Hanzi notebook. The new app
 
 ## Games
 
-| Game | What you do |
-| --- | --- |
-| Cards | Flip the card, or type the answer |
-| Test | Choose the right pinyin and the right meaning |
-| Listen | Hear the word and choose it |
-| Type | Write the pinyin, the characters or the meaning |
-| Match | Join pairs against the clock |
-| Draw | Draw the character from memory |
-| Strokes | Draw the character following the stroke order |
+| Game    | What you do                                     |
+| ------- | ----------------------------------------------- |
+| Cards   | Flip the card, or type the answer               |
+| Test    | Choose the right pinyin and the right meaning   |
+| Listen  | Hear the word and choose it                     |
+| Type    | Write the pinyin, the characters or the meaning |
+| Match   | Join pairs against the clock                    |
+| Draw    | Draw the character from memory                  |
+| Strokes | Draw the character following the stroke order   |
 
 - Draw and Strokes use Hanzi Writer. Stroke data comes from the `hanzi-writer-data` package. Its licence (Arphic Public License) must be credited.
 - While drawing, the app says if a stroke is wrong, how many strokes are left and how many mistakes there were. After 3 mistakes on a stroke it can show a hint.
