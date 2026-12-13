@@ -5,7 +5,7 @@ The first version of this app was a single page: the Hanzi notebook. The new app
 ## Topics
 
 - The home page lists vocabulary topics, for example one per lesson.
-- A topic is created by pasting text. One word per line: characters, pinyin and meaning, separated by `|`, a tab or `-`.
+- A topic is created by pasting text. One word per line: characters, pinyin and meaning, separated by `|`, a tab or a hyphen with a space on each side.
 - Lines that start with `>` add an example sentence to the word above: characters, pinyin and meaning.
 - Repeated words in a topic are ignored.
 
