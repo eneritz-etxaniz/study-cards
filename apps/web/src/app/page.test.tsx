@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import messages from "@/messages/en.json";
+import messages from "@/messages/es.json";
 import HomePage from "./page";
 
 describe("HomePage", () => {

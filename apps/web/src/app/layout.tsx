@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import messages from "@/messages/en.json";
+import messages from "@/messages/es.json";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ type RootLayoutProps = {
 
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
-    <html lang="en">
+    <html lang="es">
       <body className="bg-white text-slate-900 antialiased">{children}</body>
     </html>
   );

@@ -1,4 +1,4 @@
-import messages from "@/messages/en.json";
+import messages from "@/messages/es.json";
 
 export default function HomePage() {
   return (
