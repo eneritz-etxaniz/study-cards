@@ -9,7 +9,7 @@ How the app is organised: the user picks a language, and inside each language th
 
 - [x] Set up the monorepo with pnpm workspaces, ESLint and Prettier
 - [x] Create the web app in `apps/web` with Next.js, TypeScript, Tailwind and Vitest
-- [ ] Set up Storybook in the web app
+- [x] Set up Storybook in the web app
 - [ ] Set up Redux Toolkit in the web app
 - [ ] Run lint and tests on every pull request with GitHub Actions
 - [ ] Write the README: what it is and how to run it
