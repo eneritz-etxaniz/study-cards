@@ -11,7 +11,7 @@ How the app is organised: the user picks a language, and inside each language th
 - [x] Create the web app in `apps/web` with Next.js, TypeScript, Tailwind and Vitest
 - [ ] Set up Storybook in the web app
 - [ ] Set up Redux Toolkit in the web app
-- [ ] Run lint and tests on every pull request with GitHub Actions
+- [x] Run lint and tests on every pull request with GitHub Actions
 - [ ] Write the README: what it is and how to run it
 
 ## Phase 2: the notebook in React for any language (saved on the device for now)
